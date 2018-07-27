@@ -6,5 +6,5 @@ Aim of this project is to save time and cost for any data science team on infras
 
 To make the data science daily work easy and smooth, DataLab also introduces some guidelines for best practice.
 
-## Installation
-[installation](https://github.com/michaelchanwahyan/datalab/wiki/Installation)
+[Installation](https://github.com/michaelchanwahyan/datalab/wiki/Installation)
+[First Project](https://github.com/michaelchanwahyan/datalab/wiki/First-project)
