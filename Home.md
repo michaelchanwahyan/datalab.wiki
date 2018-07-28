@@ -9,6 +9,7 @@ To make the data science daily work easy and smooth, DataLab also introduces som
 ### Resources
 - #### [Installation](https://github.com/michaelchanwahyan/datalab/wiki/Installation)
 - #### [First Project](https://github.com/michaelchanwahyan/datalab/wiki/First-project)
+- #### [Set Schedule](https://github.com/michaelchanwahyan/datalab/wiki/Set-Schedule)
 
 ### Contributed by:
 
