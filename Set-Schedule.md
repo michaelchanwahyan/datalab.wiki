@@ -58,4 +58,10 @@ You can then find the registered dag on the airflow webserver via port 9090.
 On the airflow web interface, you can toggle the dag from _**off**_ to _**on**_.
 The dag will start in a minute.
 
+### Debug
+Besides using airflow's debug portal, you may also execute the following command. It does not need to wait airflow to refresh
+```
+from dsutil import NbExecuter
+NbExecuter.execute_nb('/app/user-ws/hello_world/notebook/first_nb.ipynb', '2018-10-02')
+```
 
