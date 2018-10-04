@@ -8,5 +8,8 @@ To create your first workspace, we recommend you to follow the suggestions below
 - inside your project, create two folders, _**notebook**_ and _**data**_
 - _**notebook**_ is to store jupyter notebooks
 - _**data**_ is to store generated data, non-generated data and large data is recommended to save in cloud
-- backup of -**notebook**_ is recommened
-- inside your -**notebook**_, you can create your first notebook
+- backup of _**notebook**_ is recommended
+- inside your _**notebook**_, you can create your first notebook
+
+<img src="https://github.com/michaelchanwahyan/datalab/blob/gh-pages/docs/project_structure.png" alt="project_structure" width="250"/>
+      
