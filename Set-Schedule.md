@@ -18,7 +18,7 @@ from dsutil import NbExecuter
 # Define default args
 default_args = {
     'owner': 'user',
-    'on_failure_callback': lambda context: pass
+    'on_failure_callback': lambda context: True
 }    
 
 # Define DAG setting
