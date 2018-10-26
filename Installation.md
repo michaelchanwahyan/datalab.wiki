@@ -40,6 +40,9 @@ sudo docker images
 ### 4. Execute the docker
 Scripts are saved in rundocker.sh You can execute it easily.
 ```
+# the container uses docker volume to communicate.
+# before you run up the container, be sure
+# sudo mkdir /app ; sudo chown -R $(whoami) /app ; sudo chmod u+rwx /app
 sudo bash rundocker.sh
 ```
 You can check the status via
