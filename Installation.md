@@ -23,7 +23,7 @@ sudo apt-get install docker-ce
 
 ## 2. Clone datalab github repository
 ```
-git clone https://github.com/michaelchanwahyan/datalab.git
+git lfs clone https://github.com/michaelchanwahyan/datalab.git
 ```
 
 ## 3. Build the image
