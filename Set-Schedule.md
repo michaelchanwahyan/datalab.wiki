@@ -5,7 +5,7 @@ Datalab uses airflow to control the scheduled task. You may find detailed docume
 Directory of _**dags**_ is set to _**/app/dags**_. You can create a new folder named _**dags**_.
 
 ### Create first dag file
-Inside your _**dags**_ folder, you can create a new file named with your purpose such as _**hello_world**_. 
+Inside your _**dags**_ folder, you can create a new file named with your purpose such as _**hello_world.py**_. 
 It is recommended to use the same name as the _**dag_id**_ inside the file.
 ```
 from datetime import datetime
