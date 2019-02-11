@@ -1,5 +1,5 @@
 ## Create your first workspace
-When you visit jupyter lab at port 9090 first time, you can see there is a lib folder. Lib folder stores customised python packages.
+When you visit jupyter lab at port 9999 first time, you can see there is a lib folder. Lib folder stores customised python packages.
 To create your first workspace, we recommend you to follow the suggestions below such that can fit our tools in the future.
 - create a folder with your name followed by _**-ws**_ such as _**icarus-ws**_
 
