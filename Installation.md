@@ -22,7 +22,6 @@ sudo apt-get -y install docker-ce
 ```
 
 ## 2. Clone datalab github repository
-for macOS:
 ```
 git clone --recurse-submodule https://github.com/michaelchanwahyan/datalab.git
 ```
